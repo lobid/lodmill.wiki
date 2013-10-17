@@ -5,3 +5,4 @@ This is a list of different resource descriptions in RDF that should be improved
    - http://lobid.org/resource/TT002115774/about
    - Allgemein sind Rezensionen u. U. problematisch, weil Autor/Herausgeber und Titel eines Werkes da häufig der Titel der Rezension sind, die wiederum von einem anderen Autor geschrieben wurde.
 - http://lobid.org/resource/HT017259183
+- http://lobid.org/resource/TT003086358
