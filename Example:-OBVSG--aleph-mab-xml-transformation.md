@@ -7,7 +7,7 @@ Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is
 
     bash startObvsg2lobidRdf.sh
 
-The transformed files should reside in *tmp/AC/* as N-Triples.
+The transformed files should be written to *tmp/AC/* as N-Triples.
 
 
 
