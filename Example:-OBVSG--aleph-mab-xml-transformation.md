@@ -1,4 +1,4 @@
-h1. Setup
+# Setup
 Follow the [project's setup prerequisites](https://github.com/lobid/lodmill#setup) to just make sure to have the proper *java* and *maven* installed.
 
 Then @git clone https://github.com/lobid/lodmill.git; cd lodmill/lodmill-rd; sh install-dependencies.sh; cd doc/scripts/obvsg@
