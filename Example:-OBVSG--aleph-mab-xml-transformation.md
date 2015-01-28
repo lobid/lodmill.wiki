@@ -5,7 +5,7 @@ Follow the [project's setup prerequisites](https://github.com/lobid/lodmill#setu
 
 Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is defined. Adjust the input path of your *aleph-mab-xml source file*. Then start the transformation with:
 
-    bash startObsvg2lobidRdf.sh
+    bash startObvsg2lobidRdf.sh
 
 The transformed files should reside in *tmp/AC/* as N-Triples.
 
