@@ -7,11 +7,11 @@ Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is
 
     cat obvsg-to-lobidRdf.flux
 
- Adjust the value of *input_filename* to your aleph-mab-xml source file. Then start the transformation with:
+ There, adjust the value of *input_filename* to the location of your aleph-mab-xml source file. Start the transformation with:
 
     bash startObvsg2lobidRdf.sh
 
-The transformed files should be written to *tmp/AC/* as N-Triples.
+The transformed files should be written to *./tmp/AC/* as N-Triples.
 
 
 
