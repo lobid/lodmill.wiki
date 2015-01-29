@@ -3,7 +3,11 @@ Prerequisites: Java 8 and Maven 3 (check mvn -version to make sure Maven is usin
 
     git clone https://github.com/lobid/lodmill.git; cd lodmill/lodmill-rd; sh install-dependencies.sh; cd doc/scripts/obvsg
 
-Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is defined. Adjust the input path of your *aleph-mab-xml source file*. Then start the transformation with:
+Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is defined:
+
+    cat obvsg-to-lobidRdf.flux
+
+ Adjust the value of *input_filename* to your aleph-mab-xml source file. Then start the transformation with:
 
     bash startObvsg2lobidRdf.sh
 
