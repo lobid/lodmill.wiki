@@ -3,6 +3,7 @@ Prerequisites: Java 8 and Maven 3 (check mvn -version to make sure Maven is usin
 
     git clone https://github.com/lobid/lodmill.git; cd lodmill/lodmill-rd; sh install-dependencies.sh; cd doc/scripts/obvsg
 
+Ignore exceptions, as long as the build is successful.
 Now have a look at *obvsg-to-lobidRdf.flux* where the transformation workflow is defined:
 
     cat obvsg-to-lobidRdf.flux
