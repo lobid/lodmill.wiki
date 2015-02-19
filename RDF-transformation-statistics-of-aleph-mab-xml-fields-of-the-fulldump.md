@@ -1,5 +1,5 @@
 The csv shows statistics about occurencies of fields and RDF properties as a result of the [hbz01 aleph-mab-xml full dump](http://lobid.org/download/dumps/DE-605/mabxml/) transformation.
-The left column shows leph-mab-xml field name if this field wasn't transformed. Otherwise it shows the RDF property, result of the transformation. The right column shows the occurrency of the field/property.
+The left column shows aleph-mab-xml field name if this field wasn't transformed. Otherwise it shows the RDF property, result of the transformation. The right column shows the occurrency of the field/property.
 
 
 This is just a preview because the table is too big causing trouble in this wiki. You can [download](http://lobid.org/download/dumps/DE-605/lod/statistics.csv) it (100kB).
